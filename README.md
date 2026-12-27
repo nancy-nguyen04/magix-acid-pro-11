@@ -62,3 +62,4 @@ Set up a project template with your track routing and a basic master chain befor
 Magix Acid Pro is a trademark of Magix Software GmbH. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature names and behavior may differ between product versions.
 
 <!-- m:9f7b3e16fc -->
+
